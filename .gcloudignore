@@ -1,0 +1,9 @@
+# 部署時忽略的檔案
+inventory_data.db
+*.pyc
+__pycache__
+.git
+*.bat
+README.md
+DEPLOY_GOOGLE_CLOUD.md
+.env
